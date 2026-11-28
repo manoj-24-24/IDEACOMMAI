@@ -8,7 +8,6 @@ export function SiteFooter() {
           <SparklesIcon className="h-3.5 w-3.5 text-indigo-400" />
           IdeaComm AI — Speak Your Thoughts. Communicate Your Ideas.
         </p>
-        <p>Real speech-to-text & idea understanding · session-only by design</p>
       </div>
     </footer>
   );
