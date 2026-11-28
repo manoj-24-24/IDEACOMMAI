@@ -131,7 +131,7 @@ export function PreferencesStep({
       id="step-preferences"
       number={4}
       title="Communication requirements"
-      description="Tell SignalFlow how to communicate this idea — who it is for and what it should achieve."
+      description="Tell IdeaComm how to communicate this idea — who it is for and what it should achieve."
       status={status}
       className={className}
     >

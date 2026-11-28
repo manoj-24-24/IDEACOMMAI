@@ -1,5 +1,5 @@
 /**
- * Shared domain types for SignalFlow.
+ * Shared domain types for IdeaComm.
  *
  * These types are the contract between the browser, the API routes and the
  * AI services. They contain no runtime dependencies so they can be imported

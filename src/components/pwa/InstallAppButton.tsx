@@ -118,7 +118,7 @@ export function InstallAppButton() {
         type="button"
         onClick={() => void handleClick()}
         aria-label="Install this app"
-        title="Install SignalFlow on your device"
+        title="Install IdeaComm on your device"
         className="inline-flex h-9 items-center justify-center gap-1.5 rounded-xl border border-indigo-200 bg-indigo-50 px-2.5 text-xs font-semibold text-indigo-700 shadow-sm transition-all hover:bg-indigo-100 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-indigo-500/60"
       >
         <DownloadIcon className="h-4 w-4" />
@@ -139,7 +139,7 @@ export function InstallAppButton() {
             className="w-full max-w-sm rounded-2xl border border-slate-200 bg-white p-5 shadow-xl"
           >
             <h2 id="install-title" className="text-base font-semibold text-slate-900">
-              {platform === "ios" ? "Install on your iPhone or iPad" : "Install SignalFlow"}
+              {platform === "ios" ? "Install on your iPhone or iPad" : "Install IdeaComm"}
             </h2>
 
             {platform === "ios" ? (
@@ -169,7 +169,7 @@ export function InstallAppButton() {
                   <span className="font-medium text-slate-900">Add to Home screen</span>.
                 </li>
                 <li>
-                  3. Confirm. SignalFlow then opens full screen from your home screen.
+                  3. Confirm. IdeaComm then opens full screen from your home screen.
                 </li>
               </ol>
             )}

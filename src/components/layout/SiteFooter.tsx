@@ -6,7 +6,7 @@ export function SiteFooter() {
       <div className="mx-auto flex w-full max-w-7xl flex-col gap-2 px-4 py-6 text-xs text-slate-400 sm:flex-row sm:items-center sm:justify-between sm:px-6 lg:px-8">
         <p className="flex items-center gap-1.5">
           <SparklesIcon className="h-3.5 w-3.5 text-indigo-400" />
-          SignalFlow — Speak Your Thoughts. Communicate Your Ideas.
+          IdeaComm — Speak Your Thoughts. Communicate Your Ideas.
         </p>
       </div>
     </footer>

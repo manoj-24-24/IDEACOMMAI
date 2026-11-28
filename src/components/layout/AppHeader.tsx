@@ -24,7 +24,7 @@ export function AppHeader({
           <span className="flex h-10 w-10 shrink-0 items-center justify-center overflow-hidden rounded-xl bg-white p-0.5 shadow-[0_10px_24px_-14px_rgba(29,78,216,0.7)] ring-1 ring-slate-200/80">
             <Image
               src="/brand/mark.png"
-              alt="SignalFlow logo"
+              alt="IdeaComm logo"
               width={40}
               height={40}
               priority
@@ -34,7 +34,7 @@ export function AppHeader({
           <div className="leading-tight">
             <div className="flex items-center gap-2">
               <p className="text-[15px] font-semibold tracking-tight text-slate-900">
-                SignalFlow
+                IdeaComm
               </p>
               <Badge tone="brand" className="hidden sm:inline-flex">
                 Beta

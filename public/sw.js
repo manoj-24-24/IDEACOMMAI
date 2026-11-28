@@ -1,5 +1,5 @@
 /*
- * SignalFlow service worker.
+ * IdeaComm service worker.
  *
  * Scope is deliberately narrow: it caches the app shell and hashed static
  * assets so the installed app opens instantly, and never touches /api/*, which
@@ -7,9 +7,9 @@
  */
 
 // Bump when cached shell assets change under the same URL (e.g. new icons).
-const VERSION = "v3";
-const SHELL_CACHE = `signalflow-shell-${VERSION}`;
-const ASSET_CACHE = `signalflow-assets-${VERSION}`;
+const VERSION = "v4";
+const SHELL_CACHE = `ideacomm-shell-${VERSION}`;
+const ASSET_CACHE = `ideacomm-assets-${VERSION}`;
 
 const SHELL_URLS = [
   "/",

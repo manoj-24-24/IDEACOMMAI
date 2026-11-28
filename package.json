@@ -1,8 +1,8 @@
 {
-  "name": "signalflow",
+  "name": "ideacomm",
   "version": "0.1.0",
   "private": true,
-  "description": "SignalFlow — thought-to-communication assistant",
+  "description": "IdeaComm — thought-to-communication assistant",
   "scripts": {
     "dev": "next dev",
     "build": "next build",
