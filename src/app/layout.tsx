@@ -5,14 +5,14 @@ import { ServiceWorkerRegistrar } from "@/components/pwa/ServiceWorkerRegistrar"
 import "./globals.css";
 
 export const metadata: Metadata = {
-  applicationName: "IdeaComm AI",
-  title: "IdeaComm AI — Speak Your Thoughts. Communicate Your Ideas.",
+  applicationName: "SignalFlow",
+  title: "SignalFlow — Speak Your Thoughts. Communicate Your Ideas.",
   description:
-    "Speak freely and turn your thoughts into clear communication. IdeaComm AI organises your key points and writes the message for your chosen purpose, audience, tone and format.",
+    "Speak freely and turn your thoughts into clear communication. SignalFlow organises your key points and writes the message for your chosen purpose, audience, tone and format.",
   // iOS ignores the manifest for the home-screen title and icon.
   appleWebApp: {
     capable: true,
-    title: "IdeaComm",
+    title: "SignalFlow",
     statusBarStyle: "default",
   },
   formatDetection: { telephone: false },

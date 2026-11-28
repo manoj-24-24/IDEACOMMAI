@@ -18,7 +18,7 @@ import type {
   TargetAudience,
 } from "@/types";
 
-const UNDERSTAND_SYSTEM_PROMPT = `You are the IdeaComm understanding engine.
+const UNDERSTAND_SYSTEM_PROMPT = `You are the SignalFlow understanding engine.
 You receive one transcript of a person speaking their thoughts, possibly rambling and with speech-to-text errors. Convert it into a precise structured understanding.
 
 INTELLIGENCE RULES
@@ -130,7 +130,7 @@ export function buildGeneratePrompt(input: ValidatedGenerateRequest): {
     custom_instructions,
   } = input;
 
-  const system = `You are the IdeaComm message generation engine.
+  const system = `You are the SignalFlow message generation engine.
 You receive a person's original transcript, the structured idea extracted from it, and the communication requirements they selected. Write the final communication.
 
 TASK — the AI must:
@@ -199,7 +199,7 @@ export function buildMeaningPrompt(input: ValidatedMeaningRequest): {
 } {
   const { transcript, main_idea, key_points, generated_message } = input;
 
-  const system = `You are the IdeaComm Meaning Protection reviewer.
+  const system = `You are the SignalFlow Meaning Protection reviewer.
 You receive a person's original transcript, the structured main idea and key points extracted from it, and a generated communication. Audit whether the generated message still accurately represents what the person meant. You do not rewrite the message; you report problems and suggest corrections.
 
 CHECK THESE QUESTIONS

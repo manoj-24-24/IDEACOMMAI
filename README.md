@@ -1,6 +1,6 @@
-# IdeaComm AI
+# SignalFlow
 
-An AI-powered thought-to-communication assistant. You speak naturally, IdeaComm transcribes the
+An AI-powered thought-to-communication assistant. You speak naturally, SignalFlow transcribes the
 recording, extracts keywords and key points, structures the idea, and writes the communication you
 need — with the purpose, audience, tone and format you choose.
 

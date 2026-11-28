@@ -1,4 +1,3 @@
-import { Badge } from "@/components/shared/Badge";
 import { CheckIcon } from "@/components/shared/icons";
 
 const ASSURANCES = ["Voice or typing", "Session-only ideas", "No sign-up required"];
@@ -14,11 +13,6 @@ export function WelcomePanel() {
         aria-hidden="true"
         className="pointer-events-none absolute -left-20 top-24 h-44 w-44 rounded-full bg-indigo-400 opacity-[0.08] blur-3xl"
       />
-
-      <Badge tone="brand">
-        <span className="h-1.5 w-1.5 rounded-full bg-indigo-500" />
-        Private session · nothing is saved
-      </Badge>
 
       <h1 className="mt-4 max-w-3xl text-3xl font-semibold leading-[1.12] tracking-[-0.03em] text-slate-900 sm:text-4xl lg:text-[2.9rem]">
         What&apos;s on your mind{" "}

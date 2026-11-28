@@ -9,10 +9,10 @@ import type { MetadataRoute } from "next";
 export default function manifest(): MetadataRoute.Manifest {
   return {
     id: "/",
-    name: "IdeaComm AI — Speak Your Thoughts. Communicate Your Ideas.",
-    short_name: "IdeaComm",
+    name: "SignalFlow — Speak Your Thoughts. Communicate Your Ideas.",
+    short_name: "SignalFlow",
     description:
-      "Speak freely and turn your thoughts into clear communication. IdeaComm AI organises your key points and writes the message for your chosen purpose, audience, tone and format.",
+      "Speak freely and turn your thoughts into clear communication. SignalFlow organises your key points and writes the message for your chosen purpose, audience, tone and format.",
     start_url: "/",
     scope: "/",
     display: "standalone",
